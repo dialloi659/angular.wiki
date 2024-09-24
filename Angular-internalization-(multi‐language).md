@@ -8,7 +8,9 @@ export enum Language {
 ```
 
 1. Add i18n translation files in assets folder (`assets/i18n/`)
+
 FR: fr.json
+
 ```json
 {
   "language": {
@@ -24,7 +26,9 @@ FR: fr.json
     }
 }
 ```
+
 EN: en.json
+
 ```json
 {
   "language": {
